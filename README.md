@@ -1,5 +1,4 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=42&duration=2500&pause=1200&color=00F7FF&center=true&vCenter=true&multiline=true&width=900&height=120;Senior+React+Native+Engineer;Building+Products+From+Bali+🌴" />
 </h1>
 
 <div align="center">

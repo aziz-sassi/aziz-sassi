@@ -70,7 +70,7 @@ const aziz = {
     ]
   },
 
-  philosophy: "Build fast. Scale hard. Stay independent.",
+  philosophy: "Build fast. Scale hard.",
 
   currentlyLearning: [
     "Advanced System Design",
@@ -122,10 +122,7 @@ const aziz = {
 </a>
 </div>
 
-☕ Current Status
-<div align="center">
-📍 Based in Bali⚡ Building apps solo🚀 Scaling products globally🧠 Obsessed with clean UX & performance💻 Shipping every week
-</div>
+
 
 🎧 Coding Vibes
 <div align="center">
@@ -137,12 +134,6 @@ const aziz = {
 <img src="https://github-profile-trophy.vercel.app/?username=aziz-sassi&theme=radical&no-frame=true&row=1&column=7&margin-w=15&margin-h=15"/>
 </div>
 
-💀 Philosophy
-<div align="center">
-
-“Code is leverage.
-The goal isn’t writing software.
-The goal is building freedom.”
 
 </div>
 
